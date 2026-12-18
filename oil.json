@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T22:44:24Z",
+  "updatedAt": "2026-12-18T01:48:33Z",
   "source": "tradingview",
   "unit": "USD/bbl",
   "wti": {
-    "price": 80.91,
-    "previousClose": 78.34,
-    "dayHigh": 81.43,
-    "dayLow": 78.14
+    "price": 80.64,
+    "previousClose": 80.91,
+    "dayHigh": 80.67,
+    "dayLow": 80.31
   },
   "brent": {
-    "price": 89.66,
-    "previousClose": 86.18,
-    "dayHigh": 89.72,
-    "dayLow": 86.39
+    "price": 89.46,
+    "previousClose": 89.66,
+    "dayHigh": 89.46,
+    "dayLow": 89.09
   }
 }
